@@ -38,7 +38,7 @@ don't set them yet: tell the person where they are, in their language, and don't
   row.
 - A CSV with problems is refused, naming the lines. Tell the person which lines and why; with
   their OK, `skip_bad_rows: true` imports the rest.
-- Pictures download right after the import (25 per call). Pass `images_left` to
+- Pictures download right after the import (25 per call). Send `images_left` to
   `set_product_images` to continue; uploads are limited to 100 an hour, so for a big catalog say
   the rest will come later.
 - Plan limits (`products.max`): Free 25, Starter 500, Pro 5,000, Business 10,000. On

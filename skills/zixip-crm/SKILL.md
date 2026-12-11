@@ -22,7 +22,7 @@ email count resets); when one is nearly full, say so and name the `upgrade` it w
 ## Finding people
 
 `search_contacts` matches name, email, phone, company, job title or city, and can filter by
-`tag`. Answers come 50 at a time; pass `cursor` to continue. `total` is the full count.
+`tag`. Answers come 50 at a time; send the `cursor` it returns to get the next ones. `total` is the full count.
 
 ## What a contact holds
 
