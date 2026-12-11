@@ -64,6 +64,13 @@ so send the person there for that.
 
 ## Sending email
 
+To send from their own domain (`ana@cafeluna.com` instead of `{handle}@mail.zixip.com`), call
+`add_mail_domain` and give the person every DNS record it returns, exactly as returned (type,
+name, value, and the MX priority). The ownership TXT and three DKIM CNAMEs are needed to send;
+the `optional` ones (a bounce domain on `zixip-bounce.{domain}` and a DMARC record) help emails
+reach the inbox. Their existing SPF record doesn't change. Zixip verifies the domain on its own
+once the records are published; `check_mail_domain` checks now, `list_mail_domains` shows status.
+
 If `list_emails` shows `unconfirmed`, the provider may already have accepted the message. Check its status again before considering another send. After 48 hours without confirmation it shows as `failed` with error `unconfirmed_timeout`: it may still have arrived, so ask the person before sending it again.
 
 ## Changing things
