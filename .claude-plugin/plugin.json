@@ -1,0 +1,15 @@
+{
+  "name": "zixip",
+  "version": "1.1.0",
+  "description": "Build and run a small business's website from Claude: hosted sites with forms, short links and QR codes, link-in-bio pages, a CRM with email, and a shop with orders.",
+  "author": {
+    "name": "Zixip",
+    "email": "support@zixip.com",
+    "url": "https://zixip.com"
+  },
+  "homepage": "https://zixip.com/claude-code/",
+  "repository": "https://github.com/zixip/plugins",
+  "license": "MIT",
+  "keywords": ["website", "link-in-bio", "qr", "short-links", "crm", "shop", "small-business"],
+  "privacyPolicyUrl": "https://zixip.com/legal/privacy/"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "zixip",
+  "owner": {
+    "name": "Zixip",
+    "email": "support@zixip.com",
+    "url": "https://zixip.com"
+  },
+  "metadata": {
+    "description": "Zixip for Claude Code: build and host small-business websites, links, QR codes, a CRM and a shop from Claude."
+  },
+  "plugins": [
+    {
+      "name": "zixip",
+      "source": "./",
+      "description": "Build and run a small business's website from Claude: hosted sites with forms, short links and QR codes, link-in-bio pages, a CRM with email, and a shop with orders."
+    }
+  ]
+}

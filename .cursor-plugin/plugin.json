@@ -1,0 +1,12 @@
+{
+  "name": "zixip",
+  "version": "1.1.0",
+  "description": "Build and run a small business's website from your editor: hosted sites with forms, short links and QR codes, link-in-bio pages, a CRM with email, and a shop with orders.",
+  "author": { "name": "Zixip", "email": "support@zixip.com" },
+  "homepage": "https://zixip.com/cursor/",
+  "repository": "https://github.com/zixip/plugins",
+  "license": "MIT",
+  "keywords": ["website", "link-in-bio", "qr", "short-links", "crm", "shop", "small-business"],
+  "logo": "assets/logo.png",
+  "mcpServers": ".mcp.json"
+}
