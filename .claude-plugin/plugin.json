@@ -10,6 +10,5 @@
   "homepage": "https://zixip.com/claude-code/",
   "repository": "https://github.com/zixip/plugins",
   "license": "MIT",
-  "keywords": ["website", "link-in-bio", "qr", "short-links", "crm", "shop", "small-business"],
-  "privacyPolicyUrl": "https://zixip.com/legal/privacy/"
+  "keywords": ["website", "link-in-bio", "qr", "short-links", "crm", "shop", "small-business"]
 }

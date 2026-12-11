@@ -41,7 +41,7 @@ Then start `claude`, type `/mcp`, pick `zixip` and sign in. Only want the server
 
 ## Cursor and Grok
 
-Add the plugin from the marketplace, or add the server yourself in `~/.cursor/mcp.json`:
+Add the plugin from the marketplace, or add the server yourself in Cursor's `mcp.json`:
 
 ```json
 { "mcpServers": { "zixip": { "url": "https://app.zixip.com/api/mcp" } } }
@@ -66,9 +66,6 @@ cards, menus and forms, custom domains, contacts, follow-ups and deals, email to
 stock and orders, webhooks, and stats. The app only works in the workspace you connected, with what
 your role there allows, and asks before it sends an email, deletes anything or changes where a
 printed QR code goes. Disconnect it any time in Zixip under Integrations, AI apps and API keys.
-
-For a server or a pipeline you can use a key instead of signing in: create one in Integrations and
-send it as `Authorization: Bearer zx_live_…`.
 
 ## Links
 
