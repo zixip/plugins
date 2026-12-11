@@ -1,6 +1,25 @@
+<p align="center">
+  <a href="https://zixip.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+      <img src="assets/logo.svg" alt="Zixip" height="48">
+    </picture>
+  </a>
+</p>
+
+<p align="center">Build and run a small business's website from your AI app.</p>
+
+<p align="center">
+  <a href="https://zixip.com/claude/">Claude</a> ·
+  <a href="https://zixip.com/chatgpt/">ChatGPT</a> ·
+  <a href="https://zixip.com/claude-code/">Claude Code</a> ·
+  <a href="https://zixip.com/cursor/">Cursor</a> ·
+  <a href="https://zixip.com/mcp/">Any MCP app</a>
+</p>
+
 # Zixip for AI apps
 
-Build and run a small business's website from your AI app. [Zixip](https://zixip.com) hosts the
+[Zixip](https://zixip.com) hosts the
 site and everything around it: forms that drop leads into a CRM, short links and QR codes,
 link-in-bio pages and menus, email to contacts, and a shop whose orders reach the seller on
 WhatsApp, by text, by email or at their own checkout.
