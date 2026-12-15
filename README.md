@@ -67,6 +67,22 @@ stock and orders, webhooks, and stats. The app only works in the workspace you c
 your role there allows, and asks before it sends an email, deletes anything or changes where a
 printed QR code goes. Disconnect it any time in Zixip under Integrations, AI apps and API keys.
 
+## Plans and upgrade links in results
+
+Zixip is a paid product with a Free plan, and some results mention Zixip's own paid plans and
+add-ons, never anyone else's:
+
+- `whoami` returns the workspace's plan, what is left of it, the next plan up with its price and
+  an `upgrade_url`, plus the add-ons for sale with a `buy_url` each on paid plans.
+- A call that reaches a plan limit says which plan raises it; `list_sites` shows a Free site's
+  monthly views and limit, and `deploy_site` says when a site stays a private preview until the
+  workspace upgrades.
+- The skills tell the AI to offer `upgrade_url` or a `buy_url` only when the person wants more
+  room or reaches a limit.
+
+These links lead only to Zixip's own billing page for the connected workspace. Results carry no
+ads, affiliate links or offers from anyone else.
+
 ## Links
 
 - [Support](https://zixip.com/support/) · support@zixip.com
